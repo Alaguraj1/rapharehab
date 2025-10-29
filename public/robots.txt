@@ -1,0 +1,6 @@
+# Allow all search engines to crawl all pages
+User-agent: *
+Disallow:
+
+# Sitemap
+Sitemap: https://rapharehab.ca/sitemap.xml
